@@ -11,13 +11,7 @@ terraform {
 
   # Values come from backend.hcl at init time:
   #   terraform init -backend-config=backend.hcl
-  backend "s3" {
-
-    bucket       = "aws-terraform-eks-1209"
-    key          = "eks-terraform.tfstate"
-    region       = "us-east-1"
-    use_lockfile = true
-  }
+  backend "s3" {}
 }
 
 provider "aws" {
