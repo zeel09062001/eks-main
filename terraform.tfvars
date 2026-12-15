@@ -27,3 +27,7 @@ user_node_group = {
   desired_size   = 2
   disk_size      = 30
 }
+admin_principal_arns = [
+  "arn:aws:iam::716145798645:user/mine-jenkins",
+  "arn:aws:iam::716145798645:user/Zeel_admin",
+]
